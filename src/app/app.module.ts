@@ -54,7 +54,7 @@ const routes: Routes = [
         }),
         NgxPageScrollCoreModule.forRoot({duration: 1000}),
         NgxPageScrollModule,
-        ServiceWorkerModule.register('ngsw-worker.js', {enabled: environment.production}),
+        ServiceWorkerModule.register("ngsw-worker.js", {enabled: false}) /* вимкнено навмисно: кеш працівника ламав адмінку і віддавав стару версію сайту */,
         ReactiveFormsModule
     ],
     providers: [

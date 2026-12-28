@@ -4,9 +4,9 @@
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
-    "build-locale:en": "ng build --prod=true  --lazyModules --outputHashing=none --serviceWorker=true --i18n-locale en --i18n-format xlf --i18n-file src/translate/messages.en.xlf --output-path=dist/en --baseHref /en/",
-    "build-locale:ua": "ng build --prod=true  --lazyModules --outputHashing=none --serviceWorker=true --i18n-locale ua --i18n-format xlf --i18n-file src/translate/messages.ua.xlf --output-path=dist --baseHref /",
-    "build": "npm run build-locale:ua &&  npm run build-locale:en",
+    "build-locale:en": "ng build --prod=true  --lazyModules --outputHashing=all --i18n-locale en --i18n-format xlf --i18n-file src/translate/messages.en.xlf --output-path=dist/en --baseHref /en/",
+    "build-locale:ua": "ng build --prod=true  --lazyModules --outputHashing=all --i18n-locale ua --i18n-format xlf --i18n-file src/translate/messages.ua.xlf --output-path=dist --baseHref /",
+    "build": "npm run build-locale:ua &&  npm run build-locale:en && cp src/ngsw-worker.js dist/ && cp src/ngsw-worker.js dist/en/ && rm -f dist/ngsw.json dist/en/ngsw.json",
     "test": "ng test",
     "lint": "ng lint",
     "e2e": "ng e2e"

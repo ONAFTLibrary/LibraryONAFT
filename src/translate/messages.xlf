@@ -310,7 +310,8 @@
         </context-group>
       </trans-unit>
       <trans-unit id="events-menu" datatype="html">
-        <source>Заходи на 2026 рік</source>
+        <source>Заходи на <x id="INTERPOLATION" equiv-text="{{currentYear}}"/> рік
+                    </source>
         <context-group purpose="location">
           <context context-type="sourcefile">app/header/header.component.html</context>
           <context context-type="linenumber">75</context>
@@ -321,7 +322,7 @@
         </context-group>
       </trans-unit>
       <trans-unit id="report-menu" datatype="html">
-        <source>Звіт про роботу (2025 р.)</source>
+        <source>Звіт про роботу (<x id="INTERPOLATION" equiv-text="{{reportYear}}"/> р.)</source>
         <context-group purpose="location">
           <context context-type="sourcefile">app/header/header.component.html</context>
           <context context-type="linenumber">77</context>
@@ -1261,7 +1262,7 @@
         </context-group>
       </trans-unit>
       <trans-unit id="new-books" datatype="html">
-        <source>Видання 2024-2025 рр.</source>
+        <source>Видання <x id="INTERPOLATION" equiv-text="{{previousYear}}"/>-<x id="INTERPOLATION_1" equiv-text="{{currentYear}}"/> рр.</source>
         <context-group purpose="location">
           <context context-type="sourcefile">app/books/books.component.html</context>
           <context context-type="linenumber">13</context>

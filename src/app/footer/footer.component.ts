@@ -7,6 +7,9 @@ import { Component, OnInit } from '@angular/core';
 })
 export class FooterComponent implements OnInit {
 
+  // Рік у знаку авторського права береться з годинника, щоб не правити вручну.
+  readonly currentYear: number = new Date().getFullYear();
+
   constructor() { }
 
   ngOnInit() {

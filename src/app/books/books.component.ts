@@ -11,6 +11,10 @@ import {Observable} from 'rxjs';
     styleUrls: ['./books.component.css']
 })
 export class BooksComponent implements OnInit {
+    // Роки рахуються при відкритті сторінки, щоб їх не правили вручну щороку:
+    // перший рік - попередній, другий - поточний.
+    readonly previousYear: number = new Date().getFullYear() - 1;
+    readonly currentYear: number = new Date().getFullYear();
     order: string = 'book.title';
     public booksObservable: Observable<Books[]>;
     constructor(private http: HttpService) {
